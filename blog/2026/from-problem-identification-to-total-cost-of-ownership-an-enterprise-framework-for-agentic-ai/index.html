@@ -92,11 +92,11 @@
           <img src="/images/tco-agentic-ai-hero.png" alt="From Problem Identification to Total Cost of Ownership: An Enterprise Framework for Agentic AI">
         </figure>
       
-      <p>Across enterprises, the race to adopt Agentic AI is accelerating. Executive teams and business leaders are eager to deploy autonomous agents across customer operations, IT workflows, software delivery, and business analysis. On the surface, the promise seems irresistible: automate complex knowledge work, compress operational cycle times from days to minutes, and achieve dramatic cost savings.</p>
+      <p>Across enterprises, the race to adopt Agentic AI is accelerating. Executive teams and business leaders are eager to deploy autonomous agents across customer operations, IT processes, software delivery, and business analysis. On the surface, the promise seems irresistible: automate complex knowledge work, compress operational cycle times from days to minutes, and achieve dramatic cost savings.</p>
 
 <p>Yet, as these initiatives move from initial pilot demonstrations into production, a troubling reality sets in: <strong>most enterprise agentic implementations stall or fail to deliver positive return on investment.</strong></p>
 
-<p>The failure rarely stems from the underlying artificial intelligence. Instead, organizations approach the opportunity backwards. They start with the technology rather than the business problem: they launch an agent initiative, look for an internal workflow to automate, and only discover in production that the workflow was either fundamentally unsuited for probabilistic models or that its true operating costs dwarf the manual labor it was meant to eliminate.</p>
+<p>The failure rarely stems from the underlying artificial intelligence. Instead, organizations approach the opportunity backwards. They start with the technology rather than the business problem: they launch an agent initiative, look for an internal use case to automate, and only discover in production that the use case was either fundamentally unsuited for probabilistic models or that its true operating costs dwarf the manual labor it was meant to eliminate.</p>
 
 <p>Within ninety days of rollout, operational expenses surge. Multi-turn agents enter repetitive execution loops on ambiguous inputs, consuming thousands of dollars in unbudgeted compute. Crucially, human specialists spend significant time auditing every decision the agent proposes because confidence intervals remain unpredictable.</p>
 
@@ -105,7 +105,7 @@
 <p>To build and scale agentic AI solutions that deliver verifiable enterprise value, technology leaders must guide their teams through a disciplined, two-part journey:</p>
 
 <ol>
-  <li><strong>Part 1: Problem Qualification</strong>: Using a deterministic, point-based evaluation framework to identify whether a business workflow actually warrants an autonomous agent before writing a single line of code.</li>
+  <li><strong>Part 1: Problem Qualification</strong>: Using a deterministic, point-based evaluation framework to identify whether a business use case actually warrants an autonomous agent before writing a single line of code.</li>
   <li><strong>Part 2: Total Cost of Ownership (TCO)</strong>: Modeling the true full-lifecycle costs to calculate, govern, and optimize Day-2 unit economics.</li>
 </ol>
 
@@ -115,12 +115,12 @@
 
 <p>The first rule of agentic economics is simple: <strong>never use an autonomous agent to automate a deterministic business process.</strong></p>
 
-<p>If a workflow can be solved with an if/then statement, a SQL query, a regular expression, or a standard workflow DAG (like Temporal or Airflow), building an LLM agent is the fastest way to burn capital. Probabilistic reasoning models introduce variance, latency, and hallucination risk where deterministic precision and speed are required.</p>
+<p>If a business use case can be solved with an if/then statement, a SQL query, a regular expression, or a deterministic DAG (like Temporal or Airflow), building an LLM agent is the fastest way to burn capital. Probabilistic reasoning models introduce variance, latency, and hallucination risk where deterministic precision and speed are required.</p>
 
 <p>To identify viable business problems, we evaluate potential use cases across five measurable architectural metrics:</p>
 
 <h3 id="1-cognitive-complexity-vs-task-determinism">1. Cognitive Complexity vs. Task Determinism</h3>
-<p>Does the workflow require subjective synthesis, unstructured text interpretation, and open-ended tool orchestration? Or is it a rigid, rules-based procedure?</p>
+<p>Does the use case require subjective synthesis, unstructured text interpretation, and open-ended tool orchestration? Or is it a rigid, rules-based procedure?</p>
 <ul>
   <li><em>High Determinism, Low Complexity</em>: Structured data syncing, CSV parsing, calculation jobs. <strong>Use deterministic code/scripts.</strong></li>
   <li><em>High Complexity, Unstructured Inputs</em>: Analyzing multi-source distributed traces, synthesizing code refactorings, extracting unstructured contractual intent. <strong>Strong Fit for Agentic AI.</strong></li>
@@ -204,7 +204,7 @@
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DQI = (Cognitive Latitude / Blast Radius) × P(Success) × Tool Maturity Factor
 </code></pre></div></div>
 
-<p>Only workflows that fall into <strong>Quadrant 1 (Autonomous Agent Sweet Spot)</strong> or <strong>Quadrant 2 (Co-Pilot + Strategic HITL Verification)</strong> qualify for agentic implementation. Workflows in Quadrants 3 and 4 should be kept strictly in deterministic software.</p>
+<p>Only business use cases that fall into <strong>Quadrant 1 (Autonomous Agent Sweet Spot)</strong> or <strong>Quadrant 2 (Co-Pilot + Strategic HITL Verification)</strong> qualify for agentic implementation. Use cases in Quadrants 3 and 4 should be kept strictly in deterministic software.</p>
 
 <hr />
 
@@ -225,7 +225,7 @@
   <tbody>
     <tr>
       <td><strong>1. Cognitive Latitude &amp; Reasoning Demand</strong></td>
-      <td>• <strong>High (+20)</strong>: Workflow requires open-ended synthesis, semantic interpretation, and dynamic planning across unstructured inputs.<br />• <strong>Moderate (+12)</strong>: Semi-structured inputs requiring contextual domain classification.<br />• <strong>Zero (+0)</strong>: Purely deterministic rules, structured JSON/CSV parsing, or static if/then/else branches. <em>(Flag: Build in code/SQL)</em></td>
+      <td>• <strong>High (+20)</strong>: Use case requires open-ended synthesis, semantic interpretation, and dynamic planning across unstructured inputs.<br />• <strong>Moderate (+12)</strong>: Semi-structured inputs requiring contextual domain classification.<br />• <strong>Zero (+0)</strong>: Purely deterministic rules, structured JSON/CSV parsing, or static if/then/else branches. <em>(Flag: Build in code/SQL)</em></td>
       <td>Max <strong>20 pts</strong></td>
     </tr>
     <tr>
@@ -235,7 +235,7 @@
     </tr>
     <tr>
       <td><strong>3. Tool Chain Boundedness (Compounding Reliability)</strong></td>
-      <td>• <strong>Atomic (1–3 tool calls) (+15)</strong>: Bounded sub-graph; compounding reliability exceeds 90%.<br />• <strong>Moderate (4–6 tool calls) (+8)</strong>: Multi-step chain with explicit intermediate verification gates.<br />• <strong>Fragile (&gt;10 tool calls) (-10)</strong>: Deep interdependent chains; compounding failure probability exceeds 40%.</td>
+      <td>• <strong>Atomic (1-3 tool calls) (+15)</strong>: Bounded sub-graph; compounding reliability exceeds 90%.<br />• <strong>Moderate (4-6 tool calls) (+8)</strong>: Multi-step chain with explicit intermediate verification gates.<br />• <strong>Fragile (&gt;10 tool calls) (-10)</strong>: Deep interdependent chains; compounding failure probability exceeds 40%.</td>
       <td>Max <strong>15 pts</strong> (or -10 penalty)</td>
     </tr>
     <tr>
@@ -250,7 +250,7 @@
     </tr>
     <tr>
       <td><strong>6. Human Labor Baseline &amp; Economic Leverage</strong></td>
-      <td>• <strong>High Toil (+15)</strong>: Consumes &gt;100 hours/month of senior specialist time (C_human &gt; $10,000/month).<br />• <strong>Moderate Toil (+8)</strong>: Consumes 20–100 hours/month of specialist time.<br />• <strong>Negligible Toil (+0)</strong>: Consumes &lt;10 hours/month (C_human &lt; $1,000/month).</td>
+      <td>• <strong>High Toil (+15)</strong>: Consumes &gt;100 hours/month of senior specialist time (C_human &gt; $10,000/month).<br />• <strong>Moderate Toil (+8)</strong>: Consumes 20-100 hours/month of specialist time.<br />• <strong>Negligible Toil (+0)</strong>: Consumes &lt;10 hours/month (C_human &lt; $1,000/month).</td>
       <td>Max <strong>15 pts</strong></td>
     </tr>
   </tbody>
@@ -258,13 +258,13 @@
 
 <h4 id="the-decision--implementation-rubric">The Decision &amp; Implementation Rubric</h4>
 
-<p>Once the scorecard is totaled, the workflow maps directly into an operational mandate:</p>
+<p>Once the scorecard is totaled, the business use case maps directly into an operational mandate:</p>
 
 <ul>
-  <li><strong>80 – 100 Points (Strong Go: Full Autonomous Agent)</strong>: The use case is an ideal fit for an autonomous agent loop (Quadrant 1 Sweet Spot). It operates with high reasoning latitude, low blast radius, and high automated verifiability. Deploy inside an ephemeral sandbox with automated pre-flight gates.</li>
-  <li><strong>60 – 79 Points (Conditional Go: Co-Pilot with Strategic HITL)</strong>: The workflow offers high economic leverage but carries elevated blast radius or moderate tool chain complexity (Quadrant 2). Implement as a co-pilot: the agent synthesizes plans, drafts diffs, and prepares test cases, but requires mandatory human architect sign-off before any write action.</li>
-  <li><strong>40 – 59 Points (Do Not Use Agentic AI: Deterministic Code)</strong>: The workflow is fundamentally deterministic. Building an LLM agent here will inflate latency, burn token budgets, and introduce non-deterministic errors into a rules-based problem. Solve with Python, SQL, cron jobs, or a workflow engine like Temporal.</li>
-  <li><strong>Below 40 Points (Reject: Negative ROI Anti-Pattern)</strong>: The workflow features high irreversible liability, fragile multi-step tool chains, or negligible labor savings. Proceeding will result in a stranded pilot and guaranteed budget overrun.</li>
+  <li><strong>80 - 100 Points (Strong Go: Full Autonomous Agent)</strong>: The use case is an ideal fit for an autonomous agent loop (Quadrant 1 Sweet Spot). It operates with high reasoning latitude, low blast radius, and high automated verifiability. Deploy inside an ephemeral sandbox with automated pre-flight gates.</li>
+  <li><strong>60 - 79 Points (Conditional Go: Co-Pilot with Strategic HITL)</strong>: The use case offers high economic leverage but carries elevated blast radius or moderate tool chain complexity (Quadrant 2). Implement as a co-pilot: the agent synthesizes plans, drafts diffs, and prepares test cases, but requires mandatory human architect sign-off before any write action.</li>
+  <li><strong>40 - 59 Points (Do Not Use Agentic AI: Deterministic Code)</strong>: The use case is fundamentally deterministic. Building an LLM agent here will inflate latency, burn token budgets, and introduce non-deterministic errors into a rules-based problem. Solve with Python, SQL, cron jobs, or a workflow engine like Temporal.</li>
+  <li><strong>Below 40 Points (Reject: Negative ROI Anti-Pattern)</strong>: The use case features high irreversible liability, fragile multi-step tool chains, or negligible labor savings. Proceeding will result in a stranded pilot and guaranteed budget overrun.</li>
 </ul>
 
 <h4 id="practical-walkthrough-scoring-three-business-use-cases">Practical Walkthrough: Scoring Three Business Use Cases</h4>
@@ -295,9 +295,9 @@
     </tr>
     <tr>
       <td><strong>3. Tool Chain Boundedness</strong></td>
-      <td><strong>15 pts</strong> (2–3 atomic steps: read file, generate, run tests)</td>
-      <td><strong>12 pts</strong> (3–4 steps: fetch trace, search commit, run query)</td>
-      <td><strong>8 pts</strong> (4–5 steps: OCR scan, DB query, balance check)</td>
+      <td><strong>15 pts</strong> (2-3 atomic steps: read file, generate, run tests)</td>
+      <td><strong>12 pts</strong> (3-4 steps: fetch trace, search commit, run query)</td>
+      <td><strong>8 pts</strong> (4-5 steps: OCR scan, DB query, balance check)</td>
     </tr>
     <tr>
       <td><strong>4. Automated Verifiability</strong></td>
@@ -497,7 +497,7 @@ Turn N: N × Context Re-Ingestion + Accumulating Scratchpad Noise = O(N²) Token
 <table>
   <thead>
     <tr>
-      <th>Business Workflow</th>
+      <th>Business Use Case</th>
       <th>Cognitive Complexity</th>
       <th>Blast Radius</th>
       <th>Autonomy Rate</th>
