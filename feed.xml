@@ -5,21 +5,21 @@
     <description>software architecture</description>
     <link>https://nileshprajapati.net/</link>
     <atom:link href="https://nileshprajapati.net/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Wed, 02 Dec 2026 09:20:51 +0530</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 09:20:51 +0530</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 09:46:30 +0530</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:46:30 +0530</lastBuildDate>
     <generator>Jekyll v4.4.1</generator>
     
       <item>
         <title>From Problem Identification to Total Cost of Ownership: An Enterprise Framework for Agentic AI</title>
-        <description>&lt;p&gt;Building a proof-of-concept AI agent has never been easier. You connect a reasoning model to an orchestration framework like LangGraph, wire up a few tools using the Model Context Protocol (MCP), run it inside a notebook, and watch it resolve a simulated customer query or refactor a function. The entire demonstration costs less than ten dollars in API credits. It feels like pure margin expansion.&lt;/p&gt;
+        <description>&lt;p&gt;Across enterprises, the race to adopt Agentic AI is accelerating. Executive teams and business leaders are eager to deploy autonomous agents across customer operations, IT workflows, software delivery, and business analysis. On the surface, the promise seems irresistible: automate complex knowledge work, compress operational cycle times from days to minutes, and achieve dramatic cost savings.&lt;/p&gt;
 
-&lt;p&gt;Then, you attempt to transition that agent into an enterprise production environment, and the initiative stalls.&lt;/p&gt;
+&lt;p&gt;Yet, as these initiatives move from initial pilot demonstrations into production, a troubling reality sets in: &lt;strong&gt;most enterprise agentic implementations stall or fail to deliver positive return on investment.&lt;/strong&gt;&lt;/p&gt;
 
-&lt;p&gt;In most organizations, agentic initiatives fail because they approach the problem backwards. They start with the tool rather than the problem: they select an agent framework, look for an internal workflow to automate, deploy a pilot, and only afterward discover that the workflow was either fundamentally unsuited for probabilistic models or that its true operating costs dwarf the manual labor it was meant to replace.&lt;/p&gt;
+&lt;p&gt;The failure rarely stems from the underlying artificial intelligence. Instead, organizations approach the opportunity backwards. They start with the technology rather than the business problem: they launch an agent initiative, look for an internal workflow to automate, and only discover in production that the workflow was either fundamentally unsuited for probabilistic models or that its true operating costs dwarf the manual labor it was meant to eliminate.&lt;/p&gt;
 
-&lt;p&gt;Within ninety days of post-pilot deployment, cloud bills quadruple. A multi-turn agent enters a repetitive reasoning loop on an ambiguous input and burns hundreds of dollars in tokens before an on-call engineer notices. Distributed tracing backends fill with gigabytes of uncompressed prompt logs. Crucially, human reviewers find themselves spending twenty minutes auditing every decision the agent proposes because its confidence intervals are erratic.&lt;/p&gt;
+&lt;p&gt;Within ninety days of rollout, operational expenses surge. Multi-turn agents enter repetitive execution loops on ambiguous inputs, consuming thousands of dollars in unbudgeted compute. Crucially, human specialists spend significant time auditing every decision the agent proposes because confidence intervals remain unpredictable.&lt;/p&gt;
 
-&lt;p&gt;Far from delivering automation, the initiative creates &lt;strong&gt;the Agentic Pilot Trap&lt;/strong&gt;: a system that is more expensive, slower, and higher risk than the manual workflow it replaced.&lt;/p&gt;
+&lt;p&gt;Far from delivering efficiency, the initiative creates &lt;strong&gt;the Agentic Pilot Trap&lt;/strong&gt;: a system that is more expensive, slower, and higher risk than the manual business process it was designed to replace.&lt;/p&gt;
 
 &lt;p&gt;To build and scale agentic AI solutions that deliver verifiable enterprise value, technology leaders must guide their teams through a disciplined, two-part journey:&lt;/p&gt;
 
@@ -27,8 +27,6 @@
   &lt;li&gt;&lt;strong&gt;Part 1: Problem Qualification&lt;/strong&gt;: Using a deterministic, point-based evaluation framework to identify whether a business workflow actually warrants an autonomous agent before writing a single line of code.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Part 2: Total Cost of Ownership (TCO)&lt;/strong&gt;: Modeling the true full-lifecycle costs to calculate, govern, and optimize Day-2 unit economics.&lt;/li&gt;
 &lt;/ol&gt;
-
-&lt;p&gt;Here is the architectural blueprint for executing both stages in the enterprise.&lt;/p&gt;
 
 &lt;hr /&gt;
 
@@ -501,9 +499,9 @@ Turn N: N × Context Re-Ingestion + Accumulating Scratchpad Noise = O(N²) Token
 
 &lt;p&gt;By staying close to the code and close to the unit economics, we can build agentic systems that deliver genuine, scalable enterprise value.&lt;/p&gt;
 </description>
-        <pubDate>Tue, 01 Dec 2026 10:00:00 +0530</pubDate>
-        <link>https://nileshprajapati.net/blog/2026/total-cost-of-ownership-of-agentic-ai-solutions/</link>
-        <guid isPermaLink="true">https://nileshprajapati.net/blog/2026/total-cost-of-ownership-of-agentic-ai-solutions/</guid>
+        <pubDate>Sun, 29 Nov 2026 10:00:00 +0530</pubDate>
+        <link>https://nileshprajapati.net/blog/2026/from-problem-identification-to-total-cost-of-ownership-an-enterprise-framework-for-agentic-ai/</link>
+        <guid isPermaLink="true">https://nileshprajapati.net/blog/2026/from-problem-identification-to-total-cost-of-ownership-an-enterprise-framework-for-agentic-ai/</guid>
         
         <category>agentic-ai</category>
         
